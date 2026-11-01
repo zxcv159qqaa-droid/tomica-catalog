@@ -6,6 +6,7 @@ import { db } from '@/lib/db';
 import { exportBackup, importBackup } from '@/lib/backup';
 import { useApiKey } from '@/lib/useApiKey';
 import CloudSyncSection from '@/components/CloudSyncSection';
+import BatchThumbSection from '@/components/BatchThumbSection';
 import { CheckIcon, ChevronDownIcon, DownloadIcon, TrashIcon, UploadIcon } from '@/components/icons';
 
 const section = 'border-t border-line py-6';
@@ -66,6 +67,8 @@ export default function SettingsPage() {
       <h1 className="mb-5 text-2xl font-medium">設定</h1>
 
       <CloudSyncSection className={section} />
+
+      <BatchThumbSection className={section} />
 
       <section className={section}>
         <h2 className="mb-3 text-base font-medium">資料統計</h2>
